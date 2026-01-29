@@ -1,0 +1,110 @@
+@{ ViewData["Title"] = "Services"; }
+
+<div class="main-content">
+    <section class="page-section" style="padding-top: 1rem; padding-bottom: 2rem;">
+        <div class="container text-center">
+            <h2 class="page-header" data-aos="fade-down">Our Dedicated Services</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100" style="max-width: 900px;">
+                Our core commitment extends beyond product delivery. Our dedicated Technical Services team provides expert support and render precise advice on products and their practical field applications.
+            </p>
+        </div>
+    </section>
+
+    <section class="page-section" style="background-color: var(--bg-color); padding: 1rem 0;">
+        <div class="container">
+            <h2 class="section-title">Partnering for Your Success</h2>
+            <p class="section-subtitle">
+                We provide due assistance in usage, handling, and application of our products, acting as your trusted partner in achieving enhanced yields.
+            </p>
+
+            <div class="service-grid">
+                
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                    <span class="service-icon" style="color: var(--primary-color);">🛠️</span>
+                    <h3>Technical Support</h3>
+                    <p>Thanks to our innovative solutions, farmers consistently report increasing their yields significantly. Our technical experts are available to help you implement the latest advancements in agriculture.</p>
+                    <a href="/contact" class="service-link">Get Technical Help →</a>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                    <span class="service-icon" style="color: var(--accent-color);">🗺️</span>
+                    <h3>Application Guidance</h3>
+                    <p>Experience personalized fertilizer guidance through our platform. We offer easy-to-understand advice on dosage, timing, and product mix, ensuring maximum efficiency for every crop cycle.</p>
+                    <a href="/contact" class="service-link">View Guidance Info →</a>
+                </div>
+
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                    <span class="service-icon" style="color: var(--secondary-color);">🧑‍🌾</span>
+                    <h3>Agronomist Consultant Team</h3>
+                    <p>Our dedicated support team is committed to providing prompt, professional assistance, just like your trusted local agronomist. Get expert advice tailored to your specific soil and crop needs.</p>
+                    <a href="/contact" class="service-link">Contact a Consultant →</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" data-aos="zoom-in" style="background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));">
+        <div class="container">
+            <h2 style="color: white;">Ready for Tailored Farming Solutions?</h2>
+            <p>Our comprehensive services are designed to maximize your efficiency and yield. Reach out to the Namo Crop Care team today.</p>
+            <a href="/contact" class="btn-cta">Request a Consultation</a>
+        </div>
+    </section>
+</div>
+
+<style>/* Service Grid Styling */
+    .service-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2.5rem;
+        margin-top: 3rem;
+        padding: 0 var(--content-padding-x);
+    }
+
+    /* Individual Service Card */
+    .service-card {
+        background: white;
+        padding: 2.5rem;
+        border-radius: var(--border-radius);
+        box-shadow: var(--box-shadow);
+        text-align: center;
+        transition: transform 0.3s ease;
+        border-bottom: 5px solid var(--primary-color);
+    }
+    .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Service Icon */
+    .service-icon {
+        font-size: 3rem;
+        display: block;
+        margin-bottom: 1rem;
+    }
+
+    /* Service Heading */
+    .service-card h3 {
+        color: var(--text-dark);
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        font-weight: 700;
+    }
+
+    /* Service Link */
+    .service-link {
+        display: inline-block;
+        margin-top: 1rem;
+        color: var(--primary-color);
+        text-decoration: none;
+        font-weight: 600;
+        transition: color 0.3s;
+    }
+    .service-link:hover {
+        color: var(--accent-color);
+    }
+
+    /* Responsive adjustments for mobile */
+}
+</style>

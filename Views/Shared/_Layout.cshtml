@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - NAMO CROP CARE INDUSTRIES</title>
+    
+    <link rel="stylesheet" href="~/bootstrap/bootstrap.min.css" /> 
+    
+    <link rel="stylesheet" href="~/css/app.css" />
+    <link rel="stylesheet" href="~/css/AgriPortfolio.styles.css" />
+
+    <link rel="icon" type="image/png" href="~/favicon.png" />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="site-container">
+        <header class="main-header">
+            <div class="header-container">
+                <a class="header-brand" asp-controller="Home" asp-action="Index">
+                    <img src="~/images/NCCI.png" alt="Company Logo" class="logo" style="max-height: 55px; width: auto;">
+                </a>
+
+                <nav class="header-nav">
+                    <a class="nav-link" asp-controller="Home" asp-action="Index">Home</a>
+                    <a class="nav-link" asp-controller="Product" asp-action="Index">Products</a>
+                  <a class="nav-link" asp-controller="AboutUs" asp-action="AboutUs">About Us</a>
+                    <a class="nav-link" asp-controller="Contact" asp-action="Index">Contact Us</a>
+                    <a class="nav-link" asp-controller="Home" asp-action="Services">Services</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <article class="content px-4">
+                @RenderBody()
+            </article>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-content">
+                <p>© 2025 NAMO CROP CARE INDUSTRIES. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="https://wa.me/9016414393" target="_blank" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1E3mzC6Dwy/?mibextid=qi2Omg" target="_blank" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="mailto:namocrop@gmail.com" aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+                <p class="sidebar-tagline">Sustainable Agriculture</p>
+            </div>
+        </footer>
+    </div>
+
+   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script src="~/bootstrap/bootstrap.bundle.min.js"></script> <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+
+</body>
+</html>

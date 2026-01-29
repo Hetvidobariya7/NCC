@@ -1,0 +1,89 @@
+@model NCC.Models.ContactFormModel
+@{ ViewData["Title"] = "Contact Us"; }
+
+<div class="page-section">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Get In Touch With Us 🤝</h2>
+         <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+            Send us a message using the form below or find our location details. We are ready to help you grow!
+        </p>
+        <div class="contact-grid">
+            <div class="contact-form-container" data-aos="fade-right">
+                
+                @if (ViewBag.Success == true)
+                {
+                    <div class="icon" style="color: #28a745; text-align: center;">👍</div>
+                    <h1 style="text-align: center;">Message Sent Successfully!</h1>
+                    <p style="text-align: center;">Thank you for reaching out.</p>
+                }
+                else
+                {
+                    <div class="icon" style="text-align: center;">📧</div>
+                    <h3 style="text-align: center; margin-bottom: 2rem;">Send Your Enquiry</h3>
+
+                    <form asp-action="Submit" method="post">
+                        
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input asp-for="Name" class="form-control" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input asp-for="Email" class="form-control" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Mobile Number</label>
+                            <input asp-for="PhoneNumber" class="form-control" />
+                            <span asp-validation-for="PhoneNumber" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <input asp-for="Subject" class="form-control" />
+                            <span asp-validation-for="Subject" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea asp-for="Message" class="form-control"></textarea>
+                            <span asp-validation-for="Message" class="text-danger"></span>
+                        </div>
+
+                        <button type="submit" class="btn-submit">SEND MESSAGE</button>
+                    </form>
+                }
+            </div>
+ <div class="location-section" data-aos="fade-left" style="text-align: center; padding: 2rem; background: white; border-radius: var(--border-radius); box-shadow: var(--box-shadow);">
+                <h3 data-aos="fade-up" class="section-title" style="margin-bottom: 2rem;">Our Location</h3>
+                <div class="address-block" data-aos="fade-up" data-aos-delay="100" style="line-height: 1.8; margin-bottom: 2rem;">
+                    <p style="font-size: 1.15rem; color: var(--primary-color); font-weight: 700;">NAMO CROP CARE INDUSTRIES</p>
+                    <p style="color: #555;">
+                        Plot No. 6 to 9, Survey No. 71/1, Rampura Char Rasta,<br>
+                        Rampura, Ta. & Dist: Mehsana, Gujarat, India - 384002
+                    </p>
+                    <p style="margin-top: 1.5rem;">
+                        <strong style="color: var(--text-dark);">Customer Care:</strong> <a href="tel:+919016414393" style="color: var(--primary-color); text-decoration: none;">+91 91730 85551</a><br>
+                        <strong style="color: var(--text-dark);">Email:</strong> <a href="mailto:namocrop@gmail.com" style="color: var(--primary-color); text-decoration: none;">namocrop@gmail.com</a>
+                    </p>
+                </div>
+                <div class="map-container" data-aos="fade-up" data-aos-delay="200" style="margin-top: 2rem;">
+                    @* NOTE: Replace the placeholder URL with the actual Google Maps embed link for better functionality. 
+                        The placeholder https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.321303248358!2d72.396558!3d23.593593!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDM1JzM2LjkiTiA3MsKwMjMnNDcuNiJF!5e0!3m2!1sen!2sin!4v1668516353148!5m2!1sen!2sin may not display a map.
+                        Use the actual embed code from Google Maps for the address:
+                        Plot No. 6 to 9, Survey No. 71/1, Rampura Char Rasta, Rampura, Ta. & Dist: Mehsana, Gujarat, India
+                    *@
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.5835980062776!2d72.39088518885566!3d23.49884587372297!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395c52c000000001%3A0x6a125b399676673d!2sRampura%20Char%20Rasta!5e0!3m2!1sen!2sin!4v1701358352554!5m2!1sen!2sin" 
+                        width="100%" height="400" style="border:0; border-radius: var(--border-radius);" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+            @* --- END NEW LOCATION SECTION INTEGRATION --- *@
+        </div>
+    </div>
+</div>
